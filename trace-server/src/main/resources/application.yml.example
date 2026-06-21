@@ -1,0 +1,20 @@
+server:
+  port: 8080
+  address: 0.0.0.0
+
+spring:
+  application:
+    name: trace-server
+  jackson:
+    time-zone: Asia/Shanghai
+    date-format: yyyy-MM-dd HH:mm:ss
+
+trace:
+  data-dir: ./data
+  jwt:
+    secret: TraceServerJwtSecretKey2026ChangeMeInProductionEnvironment
+    expiration-ms: 604800000
+
+logging:
+  level:
+    com.trace.server: info

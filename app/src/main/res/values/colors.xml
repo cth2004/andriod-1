@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lumi_navy">#0A1628</color>
+    <color name="lumi_navy_light">#132238</color>
+    <color name="lumi_card">#1A2D4A</color>
+    <color name="lumi_card_elevated">#243B5E</color>
+    <color name="lumi_accent">#6B9BD1</color>
+    <color name="lumi_accent_dim">#4A7BB5</color>
+    <!-- 兼容旧引用，统一映射为冷色 accent，不再使用黄色 -->
+    <color name="lumi_gold">@color/lumi_accent</color>
+    <color name="lumi_gold_dim">@color/lumi_accent_dim</color>
+    <color name="cyber_black">@color/lumi_navy</color>
+    <color name="cyber_card">@color/lumi_card</color>
+    <color name="cyber_card_elevated">@color/lumi_card_elevated</color>
+    <color name="cyber_orange">@color/lumi_accent</color>
+    <color name="cyber_orange_dim">@color/lumi_accent_dim</color>
+    <color name="cyber_blue">@color/lumi_accent</color>
+    <color name="cyber_green">#34C759</color>
+    <color name="cyber_red">#FF3B30</color>
+    <color name="cyber_gold">@color/lumi_accent</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A8B8CC</color>
+    <color name="text_tertiary">#6B7C93</color>
+    <color name="divider">#2A3F5F</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

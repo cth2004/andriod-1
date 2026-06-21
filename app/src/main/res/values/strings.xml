@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">光迹</string>
+
+    <string name="tab_map">地图</string>
+    <string name="tab_timeline">日记</string>
+    <string name="tab_statistics">统计</string>
+    <string name="tab_memories">回忆</string>
+    <string name="tab_profile">我的</string>
+
+    <string name="login_title">登录 光迹</string>
+    <string name="login_subtitle">用照片记录你的足迹</string>
+    <string name="register_title">注册账号</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="nickname">昵称</string>
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="save">保存</string>
+    <string name="go_register">没有账号？去注册</string>
+    <string name="go_login">已有账号？去登录</string>
+
+    <string name="filter_day">日</string>
+    <string name="filter_week">周</string>
+    <string name="filter_month">月</string>
+    <string name="filter_year">年</string>
+    <string name="filter_all">全部</string>
+
+    <string name="photo_map_title">相片足迹</string>
+    <string name="photo_count">%1$d 张有定位的照片</string>
+    <string name="map_photo_preview">此地照片</string>
+    <string name="map_photo_swipe_hint">左右滑动浏览此地照片</string>
+    <string name="map_photo_count_badge">%1$d 张</string>
+    <string name="map_photo_page_index">%1$d / %2$d</string>
+    <string name="map_marker_snippet">%1$d 张照片 · 点击查看</string>
+    <string name="empty_photos_map">暂无带位置的照片，请先扫描相册</string>
+    <string name="empty_timeline">还没有日记，去「我的」扫描相册吧</string>
+    <string name="empty_memories">「去年的今天」还没有照片回忆</string>
+
+    <string name="timeline_subtitle">按天浏览，点卡片查看当天全部照片</string>
+    <string name="day_album_count">%1$d 张</string>
+
+    <string name="stats_overview">拍摄洞察</string>
+    <string name="stats_subtitle">从你的相册里读出的足迹数据</string>
+    <string name="stats_monthly">今年每月拍摄量</string>
+    <string name="stats_top_cities">常去城市 Top 5</string>
+    <string name="stats_total">照片总数</string>
+    <string name="stats_geo">含定位</string>
+    <string name="stats_cities">去过的城市</string>
+    <string name="stats_months">活跃月份</string>
+    <string name="stats_favorite_city">最爱拍摄 · %1$s</string>
+    <string name="stats_favorite_city_sub">在这里留下了 %1$d 张照片</string>
+    <string name="stats_peak_month">今年高峰 · %1$d 月</string>
+    <string name="stats_peak_month_sub">该月拍摄了 %1$d 张</string>
+    <string name="stats_no_data">扫描相册后，这里会显示你的拍摄洞察</string>
+    <string name="stats_no_cities">暂无城市数据</string>
+    <string name="stats_city_count">%1$d 张</string>
+
+    <string name="memories_title">那年今日</string>
+    <string name="memories_subtitle">同一月日、不同年份的照片回忆</string>
+    <string name="memory_year_ago">%1$d 年 · %2$s</string>
+
+    <string name="profile_section_account">个人资料</string>
+    <string name="profile_section_album">相册与足迹</string>
+    <string name="profile_section_sync">数据同步</string>
+    <string name="profile_photo_summary">已收录 %1$d 张 · 含位置 %2$d 张</string>
+    <string name="change_avatar">更换头像</string>
+    <string name="edit_nickname">修改昵称</string>
+    <string name="edit_nickname_hint">给自己起一个喜欢的名字</string>
+    <string name="close">关闭</string>
+    <string name="avatar_updated">头像已更新</string>
+    <string name="avatar_saved_local">头像已保存到本机</string>
+    <string name="avatar_save_failed">头像保存失败</string>
+    <string name="nickname_updated">昵称已更新</string>
+    <string name="nickname_saved_local">昵称已保存到本机</string>
+    <string name="nickname_empty">昵称不能为空</string>
+
+    <string name="scan_photos">扫描相册</string>
+    <string name="scan_complete">扫描完成：新增 %1$d 张，更新 %2$d 张，共 %3$d 张</string>
+    <string name="photo_permission_rationale">光迹需要读取相册和照片位置信息，才能识别拍摄地点。</string>
+    <string name="photo_permission_denied">请允许相册和媒体位置权限，才能扫描照片</string>
+
+    <string name="cloud_backup">备份到云端</string>
+    <string name="cloud_restore">从云端恢复</string>
+    <string name="logout">退出登录</string>
+    <string name="sync_status_checking">正在检查同步服务…</string>
+    <string name="sync_status_ok">同步服务正常，可备份与恢复</string>
+    <string name="sync_status_off">同步服务暂时不可用</string>
+    <string name="server_url">服务器地址</string>
+    <string name="server_url_hint">同一 WiFi 下填电脑 IP，如 http://192.168.1.100:8080/</string>
+    <string name="server_advanced_show">显示服务器设置</string>
+    <string name="server_advanced_hide">收起服务器设置</string>
+    <string name="save_server">保存并测试</string>
+    <string name="server_saved">服务器地址已保存</string>
+    <string name="server_connecting">正在连接…</string>
+    <string name="server_connected">连接正常</string>
+    <string name="backup_success">备份成功</string>
+    <string name="restore_success">恢复成功</string>
+
+    <string name="amap_key_hint">地图暂时无法加载</string>
+</resources>

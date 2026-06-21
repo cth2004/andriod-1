@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Trace" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/lumi_accent</item>
+        <item name="colorPrimaryVariant">@color/lumi_accent_dim</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="colorSecondary">@color/lumi_accent</item>
+        <item name="android:statusBarColor">@color/cyber_black</item>
+        <item name="android:navigationBarColor">@color/cyber_black</item>
+        <item name="android:windowBackground">@color/cyber_black</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="materialButtonStyle">@style/Widget.Trace.Button</item>
+        <item name="textInputStyle">@style/Widget.Trace.TextInput</item>
+    </style>
+
+    <style name="Widget.Trace.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/lumi_card_elevated</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeColor">@color/divider</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.Trace.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/divider</item>
+        <item name="android:textColor">@color/lumi_accent</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="Widget.Trace.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/lumi_accent</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+    </style>
+
+    <style name="Widget.Trace.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/cyber_card</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <style name="TextAppearance.Trace.Title" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Trace.Section" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FilterChip" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textSize">13sp</item>
+        <item name="android:minHeight">36dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="strokeColor">@color/divider</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="FilterChip.Selected">
+        <item name="backgroundTint">@color/cyber_card_elevated</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="strokeColor">@color/lumi_accent</item>
+    </style>
+
+    <style name="Widget.Trace.Button.ProfilePrimary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/lumi_card_elevated</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/lumi_accent_dim</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Widget.Trace.Button.ProfileSecondary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/lumi_card</item>
+        <item name="android:textColor">@color/lumi_accent</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/divider</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Widget.Trace.Button.ProfileDanger" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/lumi_card</item>
+        <item name="android:textColor">@color/cyber_red</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/cyber_red</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Widget.Trace.Button.DialogPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/lumi_accent_dim</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minWidth">88dp</item>
+    </style>
+
+    <style name="Widget.Trace.Button.DialogSecondary" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Widget.Trace.Button.TextLink" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/lumi_accent</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+</resources>

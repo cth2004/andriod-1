@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@drawable/ic_map"
+        android:title="@string/tab_map" />
+    <item
+        android:id="@+id/nav_timeline"
+        android:icon="@drawable/ic_timeline"
+        android:title="@string/tab_timeline" />
+    <item
+        android:id="@+id/nav_statistics"
+        android:icon="@drawable/ic_chart"
+        android:title="@string/tab_statistics" />
+    <item
+        android:id="@+id/nav_memories"
+        android:icon="@drawable/ic_memories"
+        android:title="@string/tab_memories" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_person"
+        android:title="@string/tab_profile" />
+</menu>
